@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>List Product</title>
+    <!-- Link Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net" rel="stylesheet">
+</head>
+<body>
+
+<div class="container mt-4">
+    <!-- Alert Success -->
+    <div th:if="${successMessage}" class="alert alert-success alert-dismissible fade show" role="alert">
+        <span th:text="${successMessage}">Pesan sukses muncul di sini</span>
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+
+    <h1>List Product</h1>
+</div>
+
+<!-- Bootstrap Bundle JS (includes Popper) -->
+<script src="https://cdn.jsdelivr.net"></script>
+</body>
+</html>
